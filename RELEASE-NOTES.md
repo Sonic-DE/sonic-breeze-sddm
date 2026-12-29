@@ -2,6 +2,10 @@
 
 Sonic Breeze SDDM brings the classic Breeze look to the SonicDE login screen.
 
+## 6.8.4 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.8.2 (2026-11-10)
 
 No SonicDE-specific changes in this release; it brings the package up to date with upstream.
